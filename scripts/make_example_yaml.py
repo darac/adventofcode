@@ -69,6 +69,13 @@ def make_example_yaml(year: int, day: int, force: bool) -> None:
         / f"year{year}"
         / f"day{day:02d}.yml"
     )
+    if not (Path(__file__).parent.parent / "tests").is_dir():
+        print(
+            "tests folder does not exist. "
+            "Are you running me from somewhere strange?"
+        )
+        return
+    outfile.parent.mkdir(parents=False, exist_ok=True)
     if not force and outfile.exists():
         print(f"File already exists: {outfile}")
         yaml.dump_all(
