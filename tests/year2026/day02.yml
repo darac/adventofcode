@@ -1,0 +1,24 @@
+---
+input: obbvb
+a: 16
+---
+input: roygbv
+a: 11
+---
+input: vbgyor
+a: 30
+---
+input: vvvvvv
+a: 35
+---
+input: rybryb
+b: 32
+---
+input: vrvbvg
+b: 33
+---
+input: groovyyoyo
+b: 55
+---
+input: roygbvroygbvroygbv
+b: 103
