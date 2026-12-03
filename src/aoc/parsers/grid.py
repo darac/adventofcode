@@ -15,10 +15,10 @@ def grid_of_chars(puzzle: str) -> tuple[Grid, int, int]:
     """
     result = {}
     lines = puzzle.splitlines()
-    y_size = len(lines)
-    x_size = len(lines[0])
-    for y_pos, line in enumerate(lines):
-        for x_pos, char in enumerate(line):
-            result[(y_pos, x_pos)] = char
+    rows = len(lines)
+    cols = len(lines[0])
+    for row, line in enumerate(lines):
+        for col, char in enumerate(line):
+            result[(row, col)] = char
 
-    return result, x_size, y_size
+    return result, cols, rows
