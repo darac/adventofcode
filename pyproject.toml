@@ -39,7 +39,7 @@
     # but some of the dependencies are slow to update,
     # so we limit here until they update.
     requires-python = "<3.16,>=3.12"
-    version         = "2025.5.0"
+    version         = "2026.0.0"
 
     [project.entry-points."adventofcode.user"]
         darac_aoc = "aoc:solve"
