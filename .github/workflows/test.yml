@@ -136,7 +136,16 @@ jobs:
               id: release
               name: Action | Semantic Version Release
               run: |
-                  pixi run -e dev semantic-release publish
+                  pixi run -e dev semantic-release -v version
+            - name: Report release decision
+              env:
+                  RELEASED: ${{ steps.release.outputs.released }}
+                  VERSION: ${{ steps.release.outputs.version }}
+                  TAG: ${{ steps.release.outputs.tag }}
+              run: |
+                  echo "Released: ${RELEASED:-false}"
+                  echo "Version: ${VERSION:-unset}"
+                  echo "Tag: ${TAG:-unset}"
             - if: steps.release.outputs.released == 'true'
               name: Publish | Upload to GitHub Release Assets
               uses: python-semantic-release/publish-action@99d4062dd393b5a7a62c5fe9ed78fb364b5674f2 # v10.7.0
