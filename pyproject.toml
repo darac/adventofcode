@@ -111,7 +111,7 @@
 
 [tool.pixi.feature.dev.pypi-dependencies]
     deptry                  = ">=0.25.1, <0.26"
-    prek                    = ">=0.5.3, <0.6"
+    prek                    = ">=0.6, <0.7"
     python-semantic-release = ">=10.6.2, <11"
     ruff                    = ">=0.17, <0.18"
     ty                      = ">=0.0.115, <0.0.116"
