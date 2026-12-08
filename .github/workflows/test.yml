@@ -1,6 +1,6 @@
 ---
 concurrency:
-    cancel-in-progress: true
+    cancel-in-progress: ${{ github.ref != 'refs/heads/main' }}
     group: ${{ github.workflow }}-${{ github.ref }}
 jobs:
     check_sonar_secret:
@@ -17,7 +17,6 @@ jobs:
                   echo "is_SONAR_TOKEN_set: ${{ env.SONAR_TOKEN != '' }}"
                   echo "is_SONAR_TOKEN_set=${{ env.SONAR_TOKEN != '' }}" >> $GITHUB_OUTPUT
     docker-image:
-        concurrency: release
         env:
             IMAGE_NAME: ${{ github.repository }}
             REGISTRY: ghcr.io
@@ -94,8 +93,9 @@ jobs:
             - name: Run type checks
               run: pixi run --environment dev ty check src tests --output-format github
     release:
-        concurrency: release
-        if: github.event_name == 'push' && github.ref == 'refs/heads/main' &&
+        if: >-
+            github.event_name == 'push' &&
+            github.ref == 'refs/heads/main' &&
             !contains(github.event.head_commit.message, 'chore(release):')
         needs: test
         outputs:
@@ -153,7 +153,6 @@ jobs:
                   github_token: ${{ secrets.GITHUB_TOKEN }}
                   tag: ${{ steps.release.outputs.tag }}
     sonar:
-        concurrency: release
         needs:
             - lint
             - test
