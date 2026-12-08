@@ -28,7 +28,8 @@
         "printoptions",
         "pygame",
         "surfarray",
-        "terminalreporter"
+        "terminalreporter",
+        "ydata"
     ],
     "editor.formatOnSave": true,
     "python.testing.pytestEnabled": true,

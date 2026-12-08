@@ -7,7 +7,7 @@ years and days.
 
 import importlib
 
-__version__ = "2026.1.0"
+__version__ = "2026.2.0"
 
 
 def solve(
