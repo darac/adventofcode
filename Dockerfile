@@ -35,7 +35,7 @@ ARG LIBPYTHON3_VERSION="3.13.5-2+deb13u5"
 # renovate: debian suite=trixie depName=python-is-python3
 ARG PYTHON_IS_PYTHON3_VERSION="3.13.3-1"
 # renovate: debian suite=trixie depName=ca-certificates
-ARG CA_CERTIFICATES_VERSION="20250419"
+ARG CA_CERTIFICATES_VERSION="20250419+deb13u1"
 # renovate: debian suite=trixie depName=libxml2
 ARG LIBXML2_VERSION="2.12.7+dfsg+really2.9.14-2.1+deb13u3"
 # renovate: debian suite=trixie depName=libstdc++6
