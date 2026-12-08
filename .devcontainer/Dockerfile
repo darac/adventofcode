@@ -1,4 +1,4 @@
-FROM mcr.microsoft.com/devcontainers/python:3.3.2-3.12-trixie
+FROM mcr.microsoft.com/devcontainers/python:3.3.2-3.12-trixie@sha256:79a80515d78783e761af1db255e92767c4e887a2d56dbeb85e7753da8c12dc16
 
 # renovate: github-release depName=prefix-dev/pixi
 ARG PIXI_VERSION="v0.85.0"
