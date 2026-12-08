@@ -31,7 +31,7 @@
             "ppa": true,
             "version": "os-provided"
         },
-        "ghcr.io/devcontainers/features/node:2.1.1": {
+        "ghcr.io/devcontainers/features/node:2.1.2": {
             "installYarnUsingApt": true,
             "nodeGypDependencies": true,
             "nvmVersion": "0.40.3",
