@@ -57,7 +57,7 @@
         }
     </style>
 
-    <text class="label" x="110" y="39" dominant-baseline="middle" text-anchor="end" xml:space="preserve">2026: ★ 10/24</text>
+    <text class="label" x="110" y="39" dominant-baseline="middle" text-anchor="end" xml:space="preserve">2026: ★ 12/24</text>
     <rect class="two-star" x="120" y="30" width="18" height="18" rx="3">
         <title>2026 Day 1: Both parts solved</title>
     </rect>
@@ -78,10 +78,10 @@
         <title>2026 Day 5: Both parts solved</title>
     </rect>
     <text class="day two-star-text" x="217.0" y="39.0">5</text>
-    <rect class="unsolved" x="230" y="30" width="18" height="18" rx="3">
-        <title>2026 Day 6: Unsolved</title>
+    <rect class="two-star" x="230" y="30" width="18" height="18" rx="3">
+        <title>2026 Day 6: Both parts solved</title>
     </rect>
-    <text class="day unsolved-text" x="239.0" y="39.0">6</text>
+    <text class="day two-star-text" x="239.0" y="39.0">6</text>
     <rect class="unsolved" x="252" y="30" width="18" height="18" rx="3">
         <title>2026 Day 7: Unsolved</title>
     </rect>
