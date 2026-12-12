@@ -98,11 +98,11 @@
         <title>2026 Day 10: Unsolved</title>
     </rect>
     <text class="day unsolved-text" x="327.0" y="39.0">10</text>
-    <rect class="unsolved today" x="340" y="30" width="18" height="18" rx="3">
+    <rect class="unsolved" x="340" y="30" width="18" height="18" rx="3">
         <title>2026 Day 11: Unsolved</title>
     </rect>
     <text class="day unsolved-text" x="349.0" y="39.0">11</text>
-    <rect class="unsolved" x="362" y="30" width="18" height="18" rx="3">
+    <rect class="unsolved today" x="362" y="30" width="18" height="18" rx="3">
         <title>2026 Day 12: Unsolved</title>
     </rect>
     <text class="day unsolved-text" x="371.0" y="39.0">12</text>
